@@ -20,7 +20,7 @@
 }
 
 body {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
+  font-family: 'Montserrat', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   color: var(--text-color);
@@ -31,7 +31,6 @@ a {
   color: var(--primary-color);
   text-decoration: none;
 }
-
 .router-link-active {
   font-weight: bold;
 }

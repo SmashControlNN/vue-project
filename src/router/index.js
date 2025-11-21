@@ -25,6 +25,26 @@ const routes = [
         path: 'courses',
         name: 'Courses',
         component: () => import('@/pages/CoursesView.vue')
+      },
+      {
+        path: 'courses/:courseId',
+        name: 'CourseDetail',
+        component: () => import('@/pages/CourseDetailView.vue')
+      },
+      {
+        path: 'courses/:courseId/lessons/:lessonId',
+        name: 'LessonDetail',
+        component: () => import('@/pages/LessonDetailView.vue')
+      },
+      {
+        path: 'sign-in',
+        name: 'SignIn',
+        component: () => import('@/pages/SignInView.vue')
+      },
+      {
+        path: 'course-editor',
+        name: 'CourseEditor',
+        component: () => import('@/pages/CourseEditor.vue')
       }
     ]
   },
