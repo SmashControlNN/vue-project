@@ -1,13 +1,14 @@
 <script setup>
-import { ref, onMounted } from 'vue'
-import { supabase } from '@/services/supabaseClient'
-const profiles = ref([])
-async function getProfiles() {
-  const { data } = await supabase.from('profiles').select()
-  profiles.value = data
-}
+
+import { onMounted } from 'vue'
+import { useProfilesRepository } from '@/composables/useProfilesRepository'
+
+// Получаем из composable состояние и функцию
+const { profiles, loading, error, fetchProfiles } = useProfilesRepository()
+
+// Загружаем профили при монтировании компонента
 onMounted(() => {
-   getProfiles()
+  fetchProfiles()
 })
 
 const formatDate = (dateString) => {
@@ -27,8 +28,9 @@ const formatDate = (dateString) => {
   <div class="about">
     <ul>
       <li v-for="profile in profiles" :key="profile.id">
-        <div class="created-at">{{ profile.name }}</div>
-        <div class="name">{{ formatDate(profile.created_at) }}</div>
+        <div class="created-at">
+          <pre>{{ profile.full_name }}</pre>
+        </div>
       </li>
     </ul>
   </div>

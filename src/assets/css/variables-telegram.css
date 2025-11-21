@@ -1,0 +1,26 @@
+/* telegram-theme-variables.css */
+/* Полный набор всех CSS переменных Telegram WebApp Theme Parameters */
+:root {
+  /* Основные цвета фона */
+  --tg-theme-bg-color: #ffffff; /* основной цвет фона приложения */
+  --tg-theme-secondary-bg-color: #efeff4; /* вторичный фон (карточки, модалки) */
+  --tg-theme-section-bg-color: rgba(56, 106, 182, 0.65); /* цвет фона секций */
+  --tg-theme-header-bg-color: #ffffff; /* цвет фона заголовка */
+  --tg-theme-bottom-bar-bg-color: #ffffff; /* цвет фона нижней панели (Bot API 7.10+) */
+
+  /* Цвета текста */
+  --tg-theme-text-color: #000000; /* основной цвет текста */
+  --tg-theme-hint-color: #999999; /* цвет подсказок и неактивного текста */
+  --tg-theme-link-color: #0088cc; /* цвет ссылок */
+  --tg-theme-accent-text-color: #3390ec; /* акцентный цвет текста */
+  --tg-theme-section-header-text-color: #6d6d72; /* цвет текста заголовков секций */
+  --tg-theme-subtitle-text-color: #999999; /* цвет текста подзаголовков */
+  --tg-theme-destructive-text-color: #e53935; /* цвет текста для деструктивных действий */
+
+  /* Цвета кнопок */
+  --tg-theme-button-color: #0088cc; /* цвет фона кнопок */
+  --tg-theme-button-text-color: #ffffff; /* цвет текста на кнопках */
+
+  /* Разделители */
+  --tg-theme-section-separator-color: #d1d1d6; /* цвет разделителей секций */
+}

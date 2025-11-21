@@ -8,7 +8,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 export default defineConfig({
   plugins: [
     vue(),
-    vueDevTools(),
+    // vueDevTools(),
   ],
   resolve: {
     alias: {
@@ -17,7 +17,7 @@ export default defineConfig({
   },
   server: {
     allowedHosts: [
-        'boskier-unaskingly-casen.ngrok-free.dev'
+        'cogently-profitable-lanternfish.cloudpub.ru'
     ]
   }
 })
